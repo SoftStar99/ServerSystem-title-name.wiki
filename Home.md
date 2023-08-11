@@ -1,1 +1,18 @@
-Welcome to the Server-title-name wiki!
+# Server System - title / name
+서버 내의 칭호 시스템과 이름 변경 시스템
+
+## ⚙️ 시스템 소개
+서버 내의 칭호 시스템과 이름 변경 시스템을 구현한 에드온입니다.
+<br>
+
+## 🕰️ 개발 기간
+* 23.08.10일 - 22.08.12일
+
+## 📌 주요 기능
+#### 칭호 - <a href="" >상세보기</a>
+- DB값 검증
+- ID찾기, PW찾기
+- 로그인 시 쿠키(Cookie) 및 세션(Session) 생성
+#### 이름 - <a href="" >상세보기</a>
+- 주소 API 연동
+- ID 중복 체크
